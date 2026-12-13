@@ -2,19 +2,19 @@
 # Conditional build:
 %bcond_with	tests		# test suite
 
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kf_ver		6.3.0
 %define		qt_ver		6.6.0
 %define		kaname		grantleetheme
 Summary:	Grantlee Theme library
 Summary(pl.UTF-8):	Biblioteka motywów Grantlee
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	2bf861781a9232612bba5cdd1d85bb49
+# Source0-md5:	fad816521940362dda0c4f4859a35df0
 URL:		https://kde.org/
 BuildRequires:	Qt6Core-devel >= %{qt_ver}
 BuildRequires:	Qt6Gui-devel >= %{qt_ver}
@@ -107,7 +107,7 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %doc README.md
 %{_libdir}/libKPim6GrantleeTheme.so.*.*.*
-%ghost %{_libdir}/libKPim6GrantleeTheme.so.6
+%ghost %{_libdir}/libKPim6GrantleeTheme.so.6.9
 %{_libdir}/qt6/plugins/kf6/ktexttemplate/kde_grantlee_plugin.so
 %{_datadir}/qlogging-categories6/grantleetheme.categories
 %{_datadir}/qlogging-categories6/grantleetheme.renamecategories
